@@ -1,0 +1,27 @@
+== BASE FAMILY jobs=[('3*M+6', '4*M+1'), ('4*M+1', '4*M+5'), ('3*M-2', '3*M+7'), ('2*M+3', '3*M+1'), ('2*M+3', '3*M+0')]  domain M>2/3
+  (2/3, 3/4): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=120 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=6 claim_holds=False
+  M=3/4 (~0.7500): OPT=35/4 SPEmin(opt/pess tie-break)=35/4/35/4 tie_nodes=30 claim_holds=False
+  (3/4, 1): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=120 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=6 claim_holds=False
+  M=1 (~1.0000): OPT=11 SPEmin(opt/pess tie-break)=11/11 tie_nodes=44 claim_holds=False
+  (1, 4/3): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=120 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=6 claim_holds=False
+  M=4/3 (~1.3333): OPT=14 SPEmin(opt/pess tie-break)=14/14 tie_nodes=1 claim_holds=False
+  (4/3, 3/2): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=120 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=6 claim_holds=False
+  M=3/2 (~1.5000): OPT=31/2 SPEmin(opt/pess tie-break)=31/2/31/2 tie_nodes=30 claim_holds=False
+  (3/2, 2): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=110 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=6 claim_holds=False
+  M=2 (~2.0000): OPT=20 SPEmin(opt/pess tie-break)=20/20 tie_nodes=87 claim_holds=False
+  (2, 5/2): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=86 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=False
+  M=5/2 (~2.5000): OPT=49/2 SPEmin(opt/pess tie-break)=49/2/49/2 tie_nodes=8 claim_holds=False
+  (5/2, 3): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=86 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=False
+  M=3 (~3.0000): OPT=29 SPEmin(opt/pess tie-break)=29/29 tie_nodes=105 claim_holds=False
+  (3, 4): OPT=9*M+2 minSPE=9*M+2 identical-tie nodes=0 #orders at min=66 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=False
+  M=4 (~4.0000): OPT=38 SPEmin(opt/pess tie-break)=38/38 tie_nodes=63 claim_holds=False
+  (4, 5): OPT=8*M+6 minSPE=8*M+6 identical-tie nodes=0 #orders at min=62 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=False
+  M=5 (~5.0000): OPT=46 SPEmin(opt/pess tie-break)=46/46 tie_nodes=34 claim_holds=False
+  (5, 6): OPT=8*M+6 minSPE=8*M+6 identical-tie nodes=0 #orders at min=60 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=False
+  M=6 (~6.0000): OPT=54 SPEmin(opt/pess tie-break)=54/54 tie_nodes=20 claim_holds=False
+  (6, 8): OPT=7*M+12 minSPE=8*M+6 identical-tie nodes=0 #orders at min=50 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=True
+  M=8 (~8.0000): OPT=68 SPEmin(opt/pess tie-break)=70/70 tie_nodes=14 claim_holds=False
+  (8, inf): OPT=7*M+12 minSPE=8*M+6 identical-tie nodes=0 #orders at min=52 cmps=4022 max|dbeta|(dalpha!=0)=16 largest root=8 claim_holds=True
+LAST PIECE: 8 to inf: {'opt': '7*M+12', 'spe': '8*M+6', 'nbest': 52, 'ties': 0, 'ncmp': 4022, 'maxdb': Fraction(16, 1), 'maxroot': Fraction(8, 1)}
+orders achieving min on last piece (0-based job indices): [(0, 1, 3, 2, 4), (0, 1, 3, 4, 2), (0, 1, 4, 2, 3), (0, 1, 4, 3, 2), (0, 2, 1, 3, 4), (0, 2, 1, 4, 3), (1, 0, 3, 2, 4), (1, 0, 3, 4, 2), (1, 0, 4, 2, 3), (1, 0, 4, 3, 2), (1, 2, 0, 3, 4), (1, 2, 0, 4, 3), (1, 2, 3, 0, 4), (1, 2, 3, 4, 0), (1, 2, 4, 0, 3), (1, 2, 4, 3, 0), (1, 3, 0, 4, 2), (1, 3, 2, 0, 4), (1, 3, 2, 4, 0), (1, 3, 4, 2, 0), (1, 4, 0, 3, 2), (1, 4, 2, 0, 3), (1, 4, 2, 3, 0), (1, 4, 3, 2, 0), (2, 0, 1, 3, 4), (2, 0, 1, 4, 3), (2, 1, 0, 3, 4), (2, 1, 0, 4, 3), (2, 1, 3, 0, 4), (2, 1, 3, 4, 0), (2, 1, 4, 0, 3), (2, 1, 4, 3, 0), (2, 3, 1, 0, 4), (2, 3, 1, 4, 0), (2, 3, 4, 1, 0), (2, 4, 1, 0, 3), (2, 4, 1, 3, 0), (2, 4, 3, 1, 0), (3, 1, 0, 4, 2), (3, 1, 2, 0, 4), (3, 1, 2, 4, 0), (3, 1, 4, 2, 0), (3, 2, 1, 0, 4), (3, 2, 1, 4, 0), (3, 4, 1, 2, 0), (4, 1, 0, 3, 2), (4, 1, 2, 0, 3), (4, 1, 2, 3, 0), (4, 1, 3, 2, 0), (4, 2, 1, 0, 3), (4, 2, 1, 3, 0), (4, 3, 1, 2, 0)]
+last piece where claim FAILS (real M): (Fraction(8, 1), Fraction(8, 1))
